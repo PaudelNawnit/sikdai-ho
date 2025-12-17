@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beautiful Page</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Roboto', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background: rgba(255,255,255,0.9);
+      backdrop-filter: blur(10px);
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    header h1 {
+      color: #4a90e2;
+    }
+
+    nav a {
+      margin-left: 20px;
+      text-decoration: none;
+      color: #333;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #4a90e2;
+    }
+
+    .hero {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      height: 80vh;
+      background: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1950&q=80') no-repeat center center/cover;
+      color: white;
+      text-shadow: 0 2px 8px rgba(0,0,0,0.6);
+    }
+
+    .hero h2 {
+      font-size: 3rem;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      margin-bottom: 30px;
+      max-width: 600px;
+    }
+
+    .btn {
+      padding: 12px 30px;
+      background: #4a90e2;
+      color: white;
+      border: none;
+      border-radius: 30px;
+      cursor: pointer;
+      font-size: 1rem;
+      transition: transform 0.3s, background 0.3s;
+    }
+
+    .btn:hover {
+      transform: scale(1.05);
+      background: #357ABD;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 50px 40px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 15px;
+      padding: 20px;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 20px 30px rgba(0,0,0,0.15);
+    }
+
+    .card h3 {
+      margin-bottom: 15px;
+      color: #4a90e2;
+    }
+
+    .card p {
+      color: #555;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px 20px;
+      background: rgba(255,255,255,0.9);
+      backdrop-filter: blur(10px);
+      box-shadow: 0 -2px 5px rgba(0,0,0,0.1);
+      margin-top: 50px;
+    }
+
+    footer p {
+      color: #555;
+    }
+
+    @media (max-width: 768px) {
+      .hero h2 {
+        font-size: 2.2rem;
+      }
+
+      .hero p {
+        font-size: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>My Beautiful Page</h1>
+    <nav>
+      <a href="#hero">Home</a>
+      <a href="#cards">Features</a>
+      <a href="#footer">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="hero">
+    <h2>Welcome to the Beautiful Page</h2>
+    <p>This is a clean, responsive, and visually appealing single-page layout built with HTML and CSS.</p>
+    <button class="btn">Get Started</button>
+  </section>
+
+  <section class="cards" id="cards">
+    <div class="card">
+      <h3>Feature One</h3>
+      <p>Clean design, responsive layout, and smooth animations for a modern feel.</p>
+    </div>
+    <div class="card">
+      <h3>Feature Two</h3>
+      <p>Cards lift on hover, giving subtle interaction feedback to users.</p>
+    </div>
+    <div class="card">
+      <h3>Feature Three</h3>
+      <p>Sticky header navigation for easy access anywhere on the page.</p>
+    </div>
+    <div class="card">
+      <h3>Feature Four</h3>
+      <p>Beautiful hero section with text overlay and call-to-action button.</p>
+    </div>
+  </section>
+
+  <footer id="footer">
+    <p>© 2025 Beautiful Page. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
